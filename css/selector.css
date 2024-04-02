@@ -1,0 +1,21 @@
+/* tag name */
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background: #ddd;
+}
+
+h1 {
+    color: rgb(20, 150, 255);
+    background-color: rgba(20, 150, 255, .2);
+    padding: 10px 25px;
+    line-height: 1.5;
+}
+
+/* class */
+
+.param {
+    font-size: 32px;
+}
